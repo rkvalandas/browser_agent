@@ -47,6 +47,12 @@ The agent features intelligent page analysis, robust error handling, and flexibl
 - **🌍 Multi-Browser Support**: Connect to existing Chrome browsers or launch new instances
 - **🔧 Multiple LLM Providers**: Support for OpenAI, Azure OpenAI, Groq, and Anthropic (Claude Sonnet 4.5)
 
+## 📊 EvalMonkey Benchmark Results (Claude Sonnet 4.5)
+
+[![EvalMonkey Reliability](https://img.shields.io/badge/Production%20Reliability-Score%3A51.4-yellow)](https://github.com/Corbell-AI/evalmonkey)
+
+*This agent scored a Production Reliability of **51.4/100** when benchmarked on Claude Sonnet 4.5 across HotpotQA, TruthfulQA, and MMLU with adversarial chaos profiles (prompt injection & schema mutation) by [EvalMonkey](https://github.com/Corbell-AI/evalmonkey).*
+
 ## 🚀 Quick Start
 
 ### Prerequisites
